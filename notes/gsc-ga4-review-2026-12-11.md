@@ -78,7 +78,7 @@ All copy changes are in `config.js`, baked 2026-12-11.
 | 2 | done | About: the fence table is described as drawn from each council's published documents, matching the fences page |
 | 3 | done | Home H1 `Find a bricklayer in Perth` (title unchanged) |
 | 4 | done | Fences: call link added to the three mid-page calls to action |
-| 5 | open | Backend ingest log: why 3 of 4 bricking-up form starts did not become leads |
+| 5 | done | Bricking-up form starts: 2 of 4 became leads (12 Nov Padbury, unattributed but carrying the page's preset job text; 6 Dec East Victoria Park). The other 2 were never submitted: no `leads` rows, no spam rows, and no `ops_events` failures (lead_insert_failed, unmatched_form, turnstile_unavailable, redirect_refused) in the window. No form change. A 14 Nov tuckpointing form (Dayton) shows `held` in `leads` but is in the dashboard's Deleted tab (archived), so it was already dealt with |
 | 6 | done | Tuckpointing history and "Why so few people do it" moved from heritage to tuckpointing; heritage keeps a short "Tuckpointing on heritage homes" section linking to it |
 | 7 | done | Restoration H2 `Brick wall maintenance: start with what the wall is telling you` |
 | 8 | done | Crack stitching: h3 "Can damaged bricks be repaired?" under Brick wall repairs |
