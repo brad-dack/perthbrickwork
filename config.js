@@ -93,7 +93,7 @@ window.SITE_CONFIG = {
     home: {
       metaTitle: "Bricklayers Perth | Find the Right Bricklayer for Your Job",
       metaDescription: "Send your brickwork job to a Perth bricklayer who does that kind of work: repairs, fences, lintels, restoration and extensions. Free, no obligation.",
-      headline: "Bricklayer in Perth",
+      headline: "Find a bricklayer in Perth",
       subheadline: "Repointing, tuckpointing and brick repairs. Brick and rendered fences and boundary walls. Extensions and additions.",
       ctaText: "Tell us about your job",
       /* IMAGERY NOTE — read before adding or swapping any image.
@@ -267,9 +267,34 @@ window.SITE_CONFIG = {
           note: "For lime mortar joints, the City of Fremantle's heritage conservation guidance gives a mix of about 1 part lime putty to 2.5 parts sand, richer (1:2 or even 1:1.5) if the sand is fine-grained - never cement. See [City of Fremantle, Technical Advice Sheet 6: Repointing lime mortar joints](https://www.fremantle.wa.gov.au/wp-content/uploads/2025/04/Technical-Advice-Sheet-6-Repointing-lime-mortar-joints.pdf)."
         },
 
+        { h2: "What tuckpointing is, and where it came from" },
+        {
+          p: [
+            "Worth a proper explanation, because it is the single most misunderstood term in this trade and it is routinely used to mean ordinary repointing.",
+            "It emerged in England between the late seventeenth and early twentieth centuries, most commonly used to imitate **gauged** or **rubbed** work: expensive, precisely shaped bricks laid with joints only a few millimetres wide, which read as a crisp, almost seamless facade - and, on cheaper buildings, to disguise irregular or damaged brick. Tuckpointing reproduced that appearance using ordinary bricks and ordinary joints. The joint is filled flush with a mortar coloured to match the brick, so the joint visually disappears into the wall. A fine ribbon of contrasting material, traditionally white lime putty and fine sand or stone dust, is then pressed into a scored groove on top, cut to a precise, uniform width. The eye reads that ribbon as the joint. The result is a wall that appears to have been laid to a tolerance it was never laid to. Done well, most people never realise a wall has been tuckpointed at all - that is the point of it.",
+            "The name comes from the ribbon being **tucked** into the finished surface. The tools are specific to the trade: a jointer for pressing the ribbon in, and a Frenchman for trimming it straight against a straightedge.",
+            "It reached Perth with federation-era and inter-war housing and it is found across the older suburbs, most often on the street-facing facade alone, because it was decoration rather than protection and there was no reason to spend it on the sides and back."
+          ]
+        },
+        /* TODO (Brad): no WA-specific source has been found for which decades
+           tuckpointing was actually common in Perth or which suburbs it survives
+           in today - don't claim more specificity than "federation-era and
+           inter-war" above until one exists. */
+        {
+          note: "The origin, technique and tools above follow [The Society for the Protection of Ancient Buildings (SPAB), Tuck pointing](https://www.spab.org.uk/advice/tuck-pointing)."
+        },
+
+        { h3: "Why so few people do it" },
+        {
+          p: [
+            "It is closer to a separate trade than to a bricklaying task. The colour matching is the hard part before any of the handwork starts - the stopping mortar has to disappear against the brick, and getting that right on weathered century-old brick is a mixing and testing exercise, not a product you buy. Then the ribbon has to be laid dead straight and dead consistent over a whole facade, by hand, for days.",
+            "There is no volume in it, so the skill has not been widely passed on. That is why a general bricklayer quoting cheerfully on tuckpointing without ever having done it is a genuine risk rather than a theoretical one, and why the advice on this page is always the same: go and look at a finished job before you commit."
+          ]
+        },
+
         { h2: "How tuckpointing is done" },
         {
-          p: "Knowing the steps is the quickest way to tell a tuckpointer from a bricklayer who has said yes to a tuckpointing job. The ribbon is the part everyone sees, but most of the skill is in the stages before it. Where the finish came from is covered on the [federation and heritage restoration page](federation-heritage-restoration.html)."
+          p: "Knowing the steps is the quickest way to tell a tuckpointer from a bricklayer who has said yes to a tuckpointing job. The ribbon is the part everyone sees, but most of the skill is in the stages before it. Where the finish came from is covered in the section above."
         },
         {
           ol: [
@@ -475,6 +500,10 @@ window.SITE_CONFIG = {
               a: "Not on a schedule. As with repointing, the trigger is condition: tuckpointing is redone when the joints under it have failed or the ribbon has weathered away, not after a set number of years, and how fast that happens depends mostly on exposure and on how well the original work was done. The answer above sets out what to look for."
             },
             {
+              q: "What time of year is best for repointing?",
+              a: "With lime mortar, any time it can be kept from drying out too fast and protected from the weather until it has hardened. On an exposed Perth wall in summer that means shade and regular dampening, so if the work is booked for the hot months, ask how it will be protected while it sets."
+            },
+            {
               q: "Can I tuckpoint my own wall?",
               a: "It is not a beginner's job. The stopping mortar has to be colour-matched to weathered brick, and the ribbon laid dead straight and consistent by hand across a whole facade, which is why tuckpointing is closer to a separate trade than to everyday bricklaying - see [why so few people do it](federation-heritage-restoration.html). A mistake on a street-facing facade is there for everyone to see."
             }
@@ -559,6 +588,9 @@ window.SITE_CONFIG = {
           }
         },
 
+        { h3: "Can damaged bricks be repaired?" },
+        { p: "Usually by replacing them. The mortar around a spalled or fretting brick is raked out, the brick is cut out without disturbing its neighbours, and a matching brick is bedded and pointed in its place. Whether a match is possible is covered in the questions further down. Replacing a brick without stopping the water or salt that damaged it means the new one goes the same way, which is why the next section comes first." },
+
         { h2: "How to tell maintenance from a structural problem" },
         { p: "Not a substitute for having someone look at it, but it tells you how worried to be." },
         { p: "**Probably maintenance:**" },
@@ -587,6 +619,7 @@ window.SITE_CONFIG = {
             "An engineer diagnoses movement. A bricklayer repairs what the engineer identifies. Doing it in the other order is the most expensive mistake available in this category."
           ]
         },
+        { p: "One crack that looks structural often is not: a **horizontal** crack along the head of a window or door, running past both ends of the opening, often with rust staining bleeding from the joint. That is usually a rusting steel lintel lifting the brickwork rather than movement under the wall. See [lintel replacement in Perth](lintel-repair-replacement.html) for how to tell the two apart." },
         { h3: "How wide is too wide" },
         {
           p: [
@@ -777,7 +810,7 @@ window.SITE_CONFIG = {
             },
             {
               q: "How do I get a wall crack repaired in Perth?",
-              a: "Work out which kind of crack it is first, using the diagnosis section above. If it is still moving or running through the bricks, an engineer diagnoses it and a bricklayer repairs what the engineer identifies. Once the movement has stopped, crack stitching is often a cheaper and less disruptive repair than rebuilding the section. Describe the crack through [the enquiry form](#enquiry) and we will tell you which route it points to."
+              a: "Work out which kind of crack it is first, using the diagnosis section above. If it is still moving or running through the bricks, an engineer diagnoses it and a bricklayer repairs what the engineer identifies. Once the movement has stopped, crack stitching is often a cheaper and less disruptive repair than rebuilding the section. Describe the crack through [the enquiry form](#enquiry) and it goes to a bricklayer who can tell you which route it points to."
             },
             {
               q: "Can I just render over it?",
@@ -804,8 +837,8 @@ window.SITE_CONFIG = {
               a: "A repair method that ties the two sides of a crack back together using stainless steel bars bonded into the mortar joints either side of it, rather than cutting out and rebuilding the wall. See the crack stitching section above for how it works."
             },
             {
-              q: "Does crack stitching fix the cause of a crack?",
-              a: "No. It repairs the masonry once the cause has stopped moving, or once the crack was never structural to begin with. Stitching a wall that is still actively moving just stitches a wall that will keep cracking - get the cause diagnosed first."
+              q: "Does crack stitching work, and does it fix the cause?",
+              a: "It works as a repair, not as a cure for the cause. It repairs the masonry once the cause has stopped moving, or once the crack was never structural to begin with. Stitching a wall that is still actively moving just stitches a wall that will keep cracking - get the cause diagnosed first."
             },
             {
               q: "How much does crack stitching cost?",
@@ -1442,7 +1475,7 @@ window.SITE_CONFIG = {
           ]
         },
 
-        { h2: "Start with what the wall is telling you" },
+        { h2: "Brick wall maintenance: start with what the wall is telling you" },
         {
           p: [
             "The City of Fremantle publishes an inspection checklist for owners of older buildings. Most of its masonry questions are worth asking of any brick house, whatever its age. Walk around the house, and if you can, do it again in heavy rain, when you can see where the water actually goes."
@@ -1581,7 +1614,7 @@ window.SITE_CONFIG = {
             }
           ]
         },
-        { p: "To get a restoration job looked at, send the details through [the enquiry form](#enquiry) or call (08) 9516 1337. Photos of the worst areas, and of the wall as a whole, help." },
+        { p: "To get a restoration job looked at, send the details through [the enquiry form](#enquiry) or call (08) 9516 1337. Photos help: say in the form that you have them, so the bricklayer can ask for them." },
         {
           form: {
             headline: "Tell us about the wall",
@@ -1643,28 +1676,11 @@ window.SITE_CONFIG = {
           ]
         },
 
-        { h2: "Tuckpointing: where it came from" },
+        { h2: "Tuckpointing on heritage homes" },
         {
           p: [
-            "Worth a proper explanation, because it is the single most misunderstood term in this trade and it is routinely used to mean ordinary repointing.",
-            "It emerged in England between the late seventeenth and early twentieth centuries, most commonly used to imitate **gauged** or **rubbed** work: expensive, precisely shaped bricks laid with joints only a few millimetres wide, which read as a crisp, almost seamless facade - and, on cheaper buildings, to disguise irregular or damaged brick. Tuckpointing reproduced that appearance using ordinary bricks and ordinary joints. The joint is filled flush with a mortar coloured to match the brick, so the joint visually disappears into the wall. A fine ribbon of contrasting material, traditionally white lime putty and fine sand or stone dust, is then pressed into a scored groove on top, cut to a precise, uniform width. The eye reads that ribbon as the joint. The result is a wall that appears to have been laid to a tolerance it was never laid to. Done well, most people never realise a wall has been tuckpointed at all - that is the point of it.",
-            "The name comes from the ribbon being **tucked** into the finished surface. The tools are specific to the trade: a jointer for pressing the ribbon in, and a Frenchman for trimming it straight against a straightedge.",
-            "It reached Perth with federation-era and inter-war housing and it is found across the older suburbs, most often on the street-facing facade alone, because it was decoration rather than protection and there was no reason to spend it on the sides and back."
-          ]
-        },
-        /* TODO (Brad): no WA-specific source has been found for which decades
-           tuckpointing was actually common in Perth or which suburbs it survives
-           in today - don't claim more specificity than "federation-era and
-           inter-war" above until one exists. */
-        {
-          note: "The origin, technique and tools above follow [The Society for the Protection of Ancient Buildings (SPAB), Tuck pointing](https://www.spab.org.uk/advice/tuck-pointing)."
-        },
-
-        { h3: "Why so few people do it" },
-        {
-          p: [
-            "It is closer to a separate trade than to a bricklaying task. The colour matching is the hard part before any of the handwork starts - the stopping mortar has to disappear against the brick, and getting that right on weathered century-old brick is a mixing and testing exercise, not a product you buy. Then the ribbon has to be laid dead straight and dead consistent over a whole facade, by hand, for days.",
-            "There is no volume in it, so the skill has not been widely passed on. That is why a general bricklayer quoting cheerfully on tuckpointing without ever having done it is a genuine risk rather than a theoretical one, and why the advice on this page is always the same: go and look at a finished job before you commit."
+            "Tuckpointing is the decorative finish most often lost on Perth's federation-era and inter-war facades: a joint filled with mortar coloured to match the brick, with a fine contrasting ribbon on top. For what it is, where it came from and how it is done, see [what tuckpointing is and how it is done in Perth](tuckpointing-repointing.html).",
+            "On a heritage home the job is usually getting back a finish that has been lost, and that is what this section covers."
           ]
         },
 
@@ -1908,7 +1924,7 @@ window.SITE_CONFIG = {
           ]
         },
 
-        { p: "Ready to get it looked at? [Send the length, height and a photo of the frontage](#enquiry) and it goes to a bricklayer who covers your part of Perth." },
+        { p: "Ready to get it looked at? [Send the length, height and suburb](#enquiry) and it goes to a bricklayer who covers your part of Perth, or call [(08) 9516 1337](tel:+61895161337)." },
 
         { h2: "What drives the price" },
 
@@ -2078,7 +2094,7 @@ window.SITE_CONFIG = {
           ]
         },
         { p: "A quote thirty per cent below the others is rarely a bargain. It is usually a different wall." },
-        { p: "Send us the length, height and suburb of your fence through [the enquiry form](#enquiry) and we will tell you what to line up before you compare." },
+        { p: "Send us the length, height and suburb of your fence through [the enquiry form](#enquiry) and it goes to a bricklayer who can tell you what their quote includes, so you can line it up against the others." },
 
         { h2: "Do you need approval for a front fence in Perth?" },
         { p: "Usually above a certain height. The starting point is a statewide standard in the R-Codes, but each council can vary it, and Perth metro's thirty or so local governments don't all set the same rules." },
@@ -2192,7 +2208,7 @@ window.SITE_CONFIG = {
            WebFetch); Mundaring's local law is a scanned PDF, read by rendering
            pages with pymupdf. */
 
-        { p: "Ready to get it looked at? [Send the length, height and a photo of the frontage](#enquiry) and it goes to a bricklayer who covers your part of Perth." },
+        { p: "Ready to get it looked at? [Send the length, height and suburb](#enquiry) and it goes to a bricklayer who covers your part of Perth, or call [(08) 9516 1337](tel:+61895161337)." },
 
         { h3: "Shared boundaries" },
         {
@@ -2323,7 +2339,7 @@ window.SITE_CONFIG = {
         {
           p: [
             "If the crack is in the house rather than the fence, see [brick wall repairs and crack stitching](brick-repairs-crack-stitching.html).",
-            "[Send a photo of the crack](#enquiry) and roughly how long the fence is."
+            "[Describe the crack](#enquiry): where it runs, how wide it is, and roughly how long the fence is. Or call [(08) 9516 1337](tel:+61895161337)."
           ]
         },
 
@@ -2662,7 +2678,7 @@ window.SITE_CONFIG = {
             },
             {
               q: "How much does tuckpointing or repointing cost in Perth?",
-              a: "Every job is different. Repointing is priced per square metre of wall and tuckpointing by the metre of joint, and the state of the existing mortar, the rake-out depth, access and scaffold move the cost more than the size of the house does. A previous cement repoint that has to come out is the most expensive starting point. The [tuckpointing and repointing page](tuckpointing-repointing.html) sets out what to check on a quote. Send through what you need via [the enquiry form](#enquiry), by phone on (08) 9516 1337, or by emailing hello@perthbrickwork.com.au, and it goes to a bricklayer who does that work, who can give you a proper indication once they know the job."
+              a: "Every job is different. Repointing is priced per square metre of wall and tuckpointing by the metre of joint, and the state of the existing mortar, the rake-out depth, access and scaffold move the cost more than the size of the house does. A previous cement repoint that has to come out is the most expensive starting point. The page on [what tuckpointing costs in Perth](tuckpointing-repointing.html) sets out what moves the price and what to check on a quote. Send through what you need via [the enquiry form](#enquiry), by phone on (08) 9516 1337, or by emailing hello@perthbrickwork.com.au, and it goes to a bricklayer who does that work, who can give you a proper indication once they know the job."
             },
             {
               q: "How much does it cost to rebuild a brick wall?",
@@ -2800,7 +2816,7 @@ window.SITE_CONFIG = {
       p: [
         "People often arrive looking for a rate per thousand bricks, because that is how bricklayers are paid subcontracting to builders on large sites.",
         "It does not translate to a domestic job. On a homeowner's job the brick laying is frequently a minority of the total. Footings, access, scaffolding, spoil removal, piers and approval can add up to more than the brickwork itself, and on repointing there is no new brick being laid at all.",
-        "What moves the cost is set out per job type on the [fences page](brick-fences-boundary-walls.html), the [tuckpointing and repointing page](tuckpointing-repointing.html) and the [brick repairs and crack stitching page](brick-repairs-crack-stitching.html), because a single rate means nothing across jobs this different.",
+        "What moves the cost is set out per job type on the [fences page](brick-fences-boundary-walls.html), the page on [what tuckpointing costs in Perth](tuckpointing-repointing.html) and the [brick repairs and crack stitching page](brick-repairs-crack-stitching.html), because a single rate means nothing across jobs this different.",
         "The [Perth brickwork cost guide](brickwork-cost-guide.html) sets out the unit each job type is quoted in, what moves the number, and the WA rules on deposits, contracts and insurance."
       ]
     },
@@ -2877,7 +2893,7 @@ window.SITE_CONFIG = {
       p: [
         "We take enquiries from Perth homeowners about bricklaying work and we get them to a bricklayer who does that type of job.",
         "We do not build, lay, point, repair, excavate, quote, attend site or certify anything. There is no crew and no equipment. Every physical part of a job is done by the bricklayer.",
-        "The other half of what we do is research. The front fence provisions on the [fences page](brick-fences-boundary-walls.html) were put together by contacting each local government individually, because nobody had published a per council reference and homeowners kept being given a single figure that is not true across the metro area. Every entry records when it was checked."
+        "The other half of what we do is research. The front fence provisions on the [fences page](brick-fences-boundary-walls.html) were put together from each local government's own published fence policy, local law or guidance page, so a homeowner can see the rule for their own council rather than one figure for the whole metro area. Every entry links to its source and records when it was checked."
       ]
     },
     {
