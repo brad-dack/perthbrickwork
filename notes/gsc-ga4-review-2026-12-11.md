@@ -85,7 +85,7 @@ All copy changes are in `config.js`, baked 2026-12-11.
 | 9 | done | Crack stitching diagnosis section: horizontal lintel crack paragraph linking "lintel replacement in Perth" |
 | 10 | done | Cost guide FAQ and home cost section link to tuckpointing as "what tuckpointing costs in Perth" |
 | 11 | done | Tuckpointing FAQ "What time of year is best for repointing?"; crack stitching FAQ renamed "Does crack stitching work, and does it fix the cause?" |
-| 12 | open | Search Console URL Inspection on /brick-extensions-additions.html (open since November) |
+| 12 | done | URL Inspection on /brick-extensions-additions.html (11 Dec): URL is on Google, page is indexed, breadcrumbs valid. Its missing impressions are a ranking question, not indexing |
 
 ## What to check next run (on or after ~2027-01-08 for a clean 28 days)
 
